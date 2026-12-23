@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Premium"
+  short_description: "Audit and refine UI motion with approval"
+  default_prompt: "Use $design-premium to audit my UI, propose motion improvements per component, and wait for my approval before editing."
